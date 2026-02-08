@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>100 отжиманий</title>
+
+<style>
+:root {
+  --green: #2ecc71;
+  --red: #e74c3c;
+  --gray: #e0e0e0;
+  --dark: #222;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #f7f7f7;
+  color: var(--dark);
+}
+
+/* КАЛЕНДАРЬ */
+.calendar-container {
+  height: 40vh;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+.day {
+  aspect-ratio: 1 / 1;
+  border-radius: 10px;
+  background: var(--gray);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.day.success {
+  background: var(--green);
+  color: white;
+}
+
+.day.fail {
+  background: var(--red);
+  color: white;
+}
+
+/* ОСНОВНОЙ КОНТЕНТ */
+.content {
+  padding: 16px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  font-size: 18px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  font-size: 18px;
+  border-radius: 12px;
+  border: none;
+  background: #000;
+  color: white;
+  cu
